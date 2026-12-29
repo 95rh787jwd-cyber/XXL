@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 · 页面走丢了</title>
+<meta name="robots" content="noindex" />
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f5f5f7;
+    --text: #1d1d1f;
+    --text-2: #6e6e73;
+    --text-3: #86868b;
+    --line-soft: #e8e8ed;
+    --blue: #0071e3;
+    --blue-hover: #0077ed;
+    --link: #0066e2;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+      "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1024px; margin: 0 auto; padding: 0 24px; }
+
+  /* 顶部毛玻璃导航 */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(251,251,253,.8);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between; height: 52px;
+  }
+  .nav-logo { font-size: 19px; font-weight: 600; letter-spacing: -.01em; color: var(--text); text-decoration: none; }
+  .nav-home { font-size: 13px; color: var(--text-2); text-decoration: none; }
+  .nav-home:hover { color: var(--text); }
+
+  .wrap { min-height: calc(100vh - 52px); display: flex; flex-direction: column; }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 72px 24px; }
+
+  .code {
+    font-size: 140px; font-weight: 800; letter-spacing: -.04em; line-height: 1;
+    background: linear-gradient(90deg,#0071e3 0%,#42a6f4 35%,#b6539e 70%,#be3a41 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  h1 { font-size: 32px; font-weight: 700; letter-spacing: -.02em; margin-top: 20px; }
+  .sub { margin-top: 12px; color: var(--text-2); font-size: 19px; max-width: 460px; }
+
+  .actions { margin-top: 36px; display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; align-items: center; }
+  .btn-pill {
+    display: inline-block; padding: 12px 26px; border-radius: 980px;
+    background: var(--blue); color: #fff; font-size: 17px; font-weight: 500;
+    text-decoration: none; transition: background .2s;
+  }
+  .btn-pill:hover { background: var(--blue-hover); }
+  .link-arrow { color: var(--link); font-size: 17px; font-weight: 500; text-decoration: none; }
+  .link-arrow:hover { text-decoration: underline; }
+
+  .jumps { margin-top: 48px; display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
+  .jumps a { color: var(--text-3); font-size: 14px; text-decoration: none; transition: color .2s; }
+  .jumps a:hover { color: var(--blue); }
+
+  footer { border-top: 1px solid var(--line-soft); background: var(--bg-alt); padding: 24px 0; }
+  footer p { font-size: 12px; color: var(--text-3); text-align: center; }
+
+  @media (max-width: 720px) {
+    .code { font-size: 96px; }
+    h1 { font-size: 26px; }
+    .sub { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="nav-logo" href="index.html">你的名字</a>
+    <a class="nav-home" href="index.html">回到首页 ›</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <main class="container">
+    <div class="code">404</div>
+    <h1>哎呀，页面走丢了。</h1>
+    <p class="sub">这个网址不存在，或者已经被移走了。要回首页看看吗？</p>
+    <div class="actions">
+      <a class="btn-pill" href="index.html">回首页</a>
+      <a class="link-arrow" href="index.html#contact">联系我<span> ›</span></a>
+    </div>
+    <div class="jumps">
+      <a href="index.html#about">关于</a>
+      <a href="index.html#projects">项目</a>
+      <a href="index.html#timeline">经历</a>
+      <a href="index.html#blog">博客</a>
+    </div>
+  </main>
+  <footer>
+    <p>Copyright © 2026 你的名字。保留所有权利。</p>
+  </footer>
+</div>
+
+</body>
+</html>
